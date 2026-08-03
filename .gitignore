@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables
+.env
+
+# Uploaded Files
+uploads/
+
+# Local Qdrant Database
+qdrant_data/
+
+# IDE Files
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Log Files
+*.log
+
+# Pytest Cache
+.pytest_cache/
+
+# Coverage Reports
+.coverage
+htmlcov/
