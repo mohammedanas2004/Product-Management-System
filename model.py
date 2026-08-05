@@ -10,3 +10,13 @@ class Document(BaseModel):
     uploaded_by: str
     uploaded_at: datetime
     chunks: int
+    s3_url: str | None = None
+
+class AIUsage(BaseModel):
+    username: str
+    question: str
+    model: str
+    response_time: float
+    status: str
+    sources: list[str]
+    timestamp: datetime

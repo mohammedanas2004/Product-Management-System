@@ -10,4 +10,5 @@ users_collection.create_index("username", unique=True)
 products_collection.create_index("id", unique=True)
 documents_collection.create_index("filename",unique=True)
 dashboard_collection.create_index("dashboard",unique=True)
+ai_usage_collection = db["ai_usage"]
     
